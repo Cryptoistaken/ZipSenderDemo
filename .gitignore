@@ -1,0 +1,5 @@
+.next
+.zig-cache
+package-lock.json
+node_modules
+out
